@@ -1,0 +1,6 @@
+{
+  "data_file": "data/students.json",
+  "storage_format": "json",
+  "log_level": "INFO"
+}
+
